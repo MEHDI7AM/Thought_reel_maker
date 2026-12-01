@@ -13,7 +13,7 @@ Thoughtframe is a lightweight browser-based tool for creating vertical, text-bas
 - Export your videos for social media.
 
 ### Live Demo
-[Try Thoughtframe](https://mehdi7am.github.io/thoughtframe/)
+[Try Thoughtframe](https://mehdi7am.github.io/Thought_reel_maker/)
 
 ### Getting Started
 1. Open the live demo.
